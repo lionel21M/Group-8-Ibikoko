@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Gadget E-Commerce</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- ================= HEADER START ================= -->
+
+<header class="header">
+
+    <a href="#home" class="brand">
+
+        <svg class="brand-icon" viewBox="0 0 90 65" aria-hidden="true">
+            <g fill="none" stroke="currentColor" stroke-width="5"
+               stroke-linecap="round" stroke-linejoin="round">
+                <path d="M5 13h12l8 34h43l8-27H21"/>
+                <path d="M28 23h40M31 32h34M34 41h28"/>
+                <path d="M18 6h12M12 17h12"/>
+                <circle cx="34" cy="56" r="4" fill="currentColor"/>
+                <circle cx="64" cy="56" r="4" fill="currentColor"/>
+            </g>
+        </svg>
+
+        <div class="brand-text">
+            <h1>Gadget <span>E-Commerce</span></h1>
+            <p>Smart Gadgets, Better Life</p>
+        </div>
+
+    </a>
+
+    <div class="header-divider"></div>
+
+    <nav class="navbar">
+        <a href="#home" class="active">HOME</a>
+        <a href="#about">ABOUT</a>
+        <a href="#products">SERVICE</a>
+        <a href="#login">LOGIN</a>
+    </nav>
+
+    <button class="header-cart" id="cartButton" aria-label="Open cart">
+        <svg viewBox="0 0 40 40" aria-hidden="true">
+            <g fill="none" stroke="currentColor" stroke-width="3"
+               stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 6h6l5 22h18l5-16H12"/>
+                <circle cx="17" cy="34" r="2" fill="currentColor"/>
+                <circle cx="30" cy="34" r="2" fill="currentColor"/>
+            </g>
+        </svg>
+        <span id="cartCount">0</span>
+    </button>
+
+</header>
+
+<!-- ================= HEADER END ================= -->
+
+
+<!-- ================= HERO START ================= -->
+
+<section class="hero" id="home">
+
+    <div class="hero-background"></div>
+
+    <div class="hero-content">
+
+        <h2>
+            Discover the latest
+            <span>Gadgets Online!</span>
+        </h2>
+
+        <p>Shop Smart. Live Better.</p>
+
+        <a href="#products" class="shop-button">
+            Shop Now <span>→</span>
+        </a>
+
+    </div>
+
+    <div class="hero-products">
+
+        <img class="hero-laptop"
+             src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=200"
+             alt="Laptop">
+
+        <img class="hero-phone"
+             src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=300"
+             alt="Smartphone">
+
+        <img class="hero-earbuds"
+             src="https://images.unsplash.com/photo-1606220945770-b5b6c2c55bf1?w=300"
+             alt="Wireless earbuds">
+
+        <img class="hero-headphones"
+             src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400"
+             alt="Headphones">
+
+    </div>
+
+    <div class="discount">
+        <strong>Up to</strong>
+        <span>50%</span>
+        <strong>OFF</strong>
+    </div>
+
+    <div class="slider-dots">
+        <span class="selected"></span>
+        <span></span>
+        <span></span>
+    </div>
+
+</section>
+
+<!-- ================= HERO END ================= -->
+
+
+<!-- ================= PRODUCTS START ================= -->
+
+<main>
+
+    <section class="products-section" id="products">
+
+        <div class="section-heading">
+
+            <h2>Our Selling Products</h2>
+
+            <a href="#products" class="view-all">
+                View All Products <span>→</span>
+            </a>
+
+        </div>
+
+        <div class="product-container">
+
+            <!-- PRODUCT 1 -->
+
+            <article class="product-card">
+
+                <div class="product-image">
+                    <img
+                        src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=400"
+                        alt="HP Laptop 15.6"
+                    >
+                </div>
+
+                <h3>HP Laptop 15.6"</h3>
+
+                <p class="price">
+                    $750 <del>$850</del>
+                </p>
+
+                <button class="add-cart" data-id="1">
+                    <span class="mini-cart">🛒</span> Add to Cart
+                </button>
+
+            </article>
+
+
+            <!-- PRODUCT 2 -->
+
+            <article class="product-card">
+
+                <div class="product-image">
+                    <img
+                        src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=400"
+                        alt="Samsung Galaxy A55"
+                    >
+                </div>
+
+                <h3>Samsung Galaxy A55</h3>
+
+                <p class="price">
+                    $450 <del>$500</del>
+                </p>
+
+                <button class="add-cart" data-id="2">
+                    <span class="mini-cart">🛒</span> Add to Cart
+                </button>
+
+            </article>
+
+
+            <!-- PRODUCT 3 -->
+
+            <article class="product-card">
+
+                <div class="product-image">
+                    <img
+                        src="https://images.unsplash.com/photo-1606220945770-b5b6c2c55bf1?w=400"
+                        alt="AirPods Pro"
+                    >
+                </div>
+
+                <h3>AirPods Pro</h3>
+
+                <p class="price">
+                    $250 <del>$300</del>
+                </p>
+
+                <button class="add-cart" data-id="3">
+                    <span class="mini-cart">🛒</span> Add to Cart
+                </button>
+
+            </article>
+
+
+            <!-- PRODUCT 4 -->
+
+            <article class="product-card">
+
+                <div class="product-image">
+                    <img
+                        src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400"
+                        alt="Smart Watch S9"
+                    >
+                </div>
+
+                <h3>Smart Watch S9</h3>
+
+                <p class="price">
+                    $120 <del>$150</del>
+                </p>
+
+                <button class="add-cart" data-id="4">
+                    <span class="mini-cart">🛒</span> Add to Cart
+                </button>
+
+            </article>
+
+
+            <!-- PRODUCT 5 -->
+
+            <article class="product-card">
+
+                <div class="product-image">
+                    <img
+                        src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400"
+                        alt="Bluetooth Headphones"
+                    >
+                </div>
+
+                <h3>Bluetooth Headphones</h3>
+
+                <p class="price">
+                    $90 <del>$120</del>
+                </p>
+
+                <button class="add-cart" data-id="5">
+                    <span class="mini-cart">🛒</span> Add to Cart
+                </button>
+
+            </article>
+
+        </div>
+
+    </section>
+
+</main>
+
+<!-- ================= PRODUCTS END ================= -->
+
+
+<!-- ================= SHOPPING CART START ================= -->
+
+<div class="cart-overlay" id="cartOverlay">
+
+    <div class="cart-panel">
+
+        <div class="cart-heading">
+            <h2>My Shopping Cart</h2>
+            <button id="closeCart" aria-label="Close cart">×</button>
+        </div>
+
+        <div id="cartItems">
+            <p class="empty-cart">Your cart is empty.</p>
+        </div>
+
+        <div class="cart-total">
+            <h3>Total: $<span id="cartTotal">0.00</span></h3>
+            <button id="checkoutButton">Checkout</button>
+        </div>
+
+    </div>
+
+</div>
+
+<!-- ================= SHOPPING CART END ================= -->
+
+
+<!-- ================= FOOTER START ================= -->
+
+<footer class="footer" id="about">
+
+    <div class="footer-column footer-brand">
+
+        <a href="#home" class="brand footer-logo">
+
+            <svg class="brand-icon" viewBox="0 0 90 65" aria-hidden="true">
+                <g fill="none" stroke="currentColor" stroke-width="5"
+                   stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M5 13h12l8 34h43l8-27H21"/>
+                    <path d="M28 23h40M31 32h34M34 41h28"/>
+                    <path d="M18 6h12M12 17h12"/>
+                    <circle cx="34" cy="56" r="4" fill="currentColor"/>
+                    <circle cx="64" cy="56" r="4" fill="currentColor"/>
+                </g>
+            </svg>
+
+            <div class="brand-text">
+                <h1>Gadget <span>E-Commerce</span></h1>
+                <p>Smart Gadgets, Better Life</p>
+            </div>
+
+        </a>
+
+    </div>
+
+
+    <div class="footer-column">
+
+        <h3>Quick Links</h3>
+
+        <div class="footer-links">
+            <a href="#home">Home</a>
+            <span>|</span>
+            <a href="#about">About</a>
+            <span>|</span>
+            <a href="#products">Service</a>
+            <span>|</span>
+            <a href="#login">Login</a>
+        </div>
+
+    </div>
+
+
+    <div class="footer-column">
+
+        <h3>Contact Us</h3>
+
+        <p>📞 &nbsp; +250 796 609 009</p>
+        <p>✉ &nbsp; info@gadgetecom.rw</p>
+
+    </div>
+
+
+    <div class="footer-column">
+
+        <h3>Follow Us</h3>
+
+        <div class="social-links">
+            <a href="#" aria-label="Facebook">f</a>
+            <a href="#" aria-label="Twitter">♥</a>
+            <a href="#" aria-label="YouTube">▶</a>
+            <a href="#" aria-label="LinkedIn">in</a>
+        </div>
+
+    </div>
+
+</footer>
+
+<div class="copyright">
+    © 2026 Gadget E-Commerce. All rights reserved.
+</div>
+
+<!-- ================= FOOTER END ================= -->
+
+<script src="script.js"></script>
+
+</body>
+</html>
